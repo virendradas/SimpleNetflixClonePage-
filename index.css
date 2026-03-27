@@ -1,0 +1,451 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(
+      rgba(0,0,0,0.75),
+      rgba(0,0,0,0.75)
+    ), url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1280,h_720,q_75,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw) no-repeat center center/cover;
+    color: white;
+    height: 93vh;
+
+    position: relative;
+}
+
+header{
+    padding: 1.5rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50rem;
+}
+
+#Language-Signin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+#Language{
+    height: 30px;
+    width: 110px;
+    background-color: transparent;
+    border-radius: 5px;
+    color: white;
+}
+#Language option{
+    color: black;
+}
+
+#signIn{
+    border-radius: 5px;
+    height: 30px;
+    width: 70px;
+    background: rgb(244, 30, 30);
+    border: none;
+    color: white;
+
+    position: relative;
+}
+
+#signIn:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#DropDown{
+    padding: 1rem;
+    border: 1px solid rgb(106, 105, 105);
+    border-radius: 10px;
+    width: 20rem;
+    position: absolute;
+    top: 2rem;
+    left: -7rem;
+
+    display: none;
+}
+.DropInput{
+    border: none;
+    background-color: rgb(79, 78, 78);
+    color: white;
+    outline: none;
+    border-radius: 10px;
+    font-size: 20px;
+}
+#signIn:hover #DropDown{
+    display: block;
+}
+
+
+
+.Main{
+    height: 80vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#contant{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+#contant h1{
+    font-size: 50px;
+}
+.email-Start{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.email-Start input{
+    width: 250px;
+    border: 1px solid rgb(129, 126, 126);
+    padding-left: 1rem;
+    border-radius: 5px;
+    height: 40px;
+    background: linear-gradient(
+      rgba(32, 31, 31, 0.75),
+      rgba(32,31,31,0.75)
+    );
+
+    color: white;
+}
+.email-Start button{
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background: rgb(244, 30, 30);
+    color: white;
+    font-size: 17px;
+}
+
+.Get:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    background-color: white;
+    color: black;
+    }
+
+
+.Card-OtherConatnt{
+    background-color: black;
+    padding: 2rem;
+    /* border: 1px solid red; */
+}
+
+#TrendingCards{
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#card{
+    border-radius: 1rem;
+    width: 150px;
+    height: 200px;
+    background: url(https://dnm.nflximg.net/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQEq9p8KKh4cDljpOPBvnme-VOdV0kO-1mqfBIHlUbqQHGNOpERWh3cjE_J6UitiD-6dryVOoz1HyEp_ab_vT4popBXwkpea8YFU.jpg?r=e8a) no-repeat center center/cover;
+}
+#card1{
+    border-radius: 1rem;
+    width: 150px;
+    height: 200px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV5LQyoSrHKm29IPtCPP-RLZqy8r5HPozm4w&s) no-repeat center center/cover;
+}
+#card2{
+    border-radius: 1rem;
+    width: 150px;
+    height: 200px;
+    background: url(https://m.media-amazon.com/images/M/MV5BMGE5Y2ZiNWYtODA4Mi00M2YxLWFjNzQtZWVmZDRiNmE1YjVjXkEyXkFqcGc@._V1_.jpg) no-repeat center center/cover;
+}
+#card3{
+    border-radius: 1rem;
+    width: 150px;
+    height: 200px;
+    background: url(https://images.filmibeat.com/ph-big/2025/11/tere-ishk-mein1764068842_0.jpeg) no-repeat center center/cover;
+}
+#card4{
+    border-radius: 1rem;
+    width: 150px;
+    height: 200px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4s0G-wPKrGTwa5qygRTI3PSfRuA9c2RJRuA&s) no-repeat center center/cover;
+}
+#card5{
+    border-radius: 1rem;
+    width: 150px;
+    height: 200px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSinelMMjQy1C6V29FgvevFJ10HtVJLDGeKkA&s) no-repeat center center/cover;
+}
+
+
+#ContantCards{
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+#C-card1{
+    width: 270px;
+    height: 230px;
+    padding: 2rem 1rem;
+    border-radius: 1rem;
+    background: linear-gradient(purple,rgb(100, 100, 252));
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    position: relative;
+}
+.positionIcon{
+    position: absolute;
+    font-size: 40px;
+    bottom: 2rem;
+    right: 2rem;
+}
+#C-card1 p{
+    color: #d1cfcf;
+}
+
+
+#ContantBtns{
+    
+    /* border: 1px solid red; */
+
+    padding: 2rem 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.contant-btns{
+    background-color: #3d3c3c;
+    color: white;
+    width: 100%;
+    height: 90px;
+    text-align: start;
+    padding-left: 2rem;
+    font-size: 25px;
+}
+
+
+.TopSameBottom{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.email-Start-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.email-Start-bottom input{
+    width: 500px;
+    height: 50px;
+    border: 1px solid rgb(129, 126, 126);
+    padding-left: 1rem;
+    border-radius: 5px;
+    background: linear-gradient(
+      rgba(32, 31, 31, 0.75),
+      rgba(32,31,31,0.75)
+    );
+
+    color: white;
+}
+.email-Start-bottom button{
+    width: 120px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    background: rgb(244, 30, 30);
+    color: white;
+    font-size: 17px;
+}
+
+/* ============================================== */
+
+
+    .gridUse{
+        border: 1px soild white;
+        
+    }
+    .parentGrid{
+        padding: 3rem;
+        background-color: black;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 2rem;
+
+        cursor: pointer;
+    }
+    .gridBoxes{
+        padding: 2rem;
+        border-radius: 1rem;
+        text-align: center;
+        font-size: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #grid1{
+        background: linear-gradient(green, white);
+        color: black;
+
+        grid-column-start: 1;
+        grid-column-end: 3;
+
+        grid-row-start: 1;
+        grid-row-end: 3;
+    }
+
+    #grid2{
+        background: linear-gradient(purple, rgb(249, 7, 249));
+
+        grid-column-start: 3;
+        grid-column-end: 5;
+
+        grid-row-start: 1;
+        grid-row-end: 2;
+    }
+
+    #grid3{
+        background: linear-gradient(rgb(164, 164, 243), blue);
+    }
+
+    #grid4{
+        background: linear-gradient(rgb(247, 167, 19), rgb(128, 83, 2));
+    }
+
+
+/* ============================================== */
+footer{
+    color: #b6b4b4;
+    background-color: black;
+    font-size: large;
+    padding: 3rem 7rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;    
+}
+#links{
+    width: 70vw;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+}
+#links a{
+    color: #b6b4b4;
+}
+
+
+#language-bottom{
+    height: 30px;
+    width: 110px;
+    background-color: transparent;
+    border-radius: 5px;
+    color: white;
+}
+
+
+/* ===================================== */
+#Animition {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: rgb(249, 20, 20);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    top: 7rem;
+    right: 45rem;
+
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+#Animition:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    background-color: white;
+    color: black;
+}
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+#Animition:hover{
+    cursor: pointer;
+    background-color: white;
+    color: black;
+}
+
+
+#Travel{
+    display: inline-block;
+    border-radius: 1rem;
+    padding: 1rem;
+    background: transparent;
+    position: absolute;
+    
+    animation: travel 10s linear infinite;
+}
+
+
+@keyframes travel {
+    0%{
+        top: 0;
+        left: 0;
+    }
+    25%{
+        top: 0;
+        left: calc(100% - 400px);
+        color: red;
+    }
+    50%{
+        top: calc(100% - 40px);
+        left: calc(100% - 400px);
+        color: yellow;
+
+    }
+    75%{
+        top: calc(100% - 40px);
+        left: 0;
+        color: blue;
+
+    }
+    100%{
+        top: 0;
+        left: 0;
+        color: white;
+    }
+}
